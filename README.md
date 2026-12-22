@@ -2,94 +2,90 @@
 
 ![LibreOffice Writer with Ribbonize](docs/screenshot.png)
 
-A LibreOffice extension that gives LibreOffice on Linux the look of Microsoft 365, in light and dark mode:
+Ribbonize makes LibreOffice on Linux look like Microsoft 365. It switches LibreOffice to the tabbed interface and adds a GTK 3 theme with a light gray ribbon, flat buttons and the active tab underlined in blue. It follows the system's light or dark mode.
 
-- tabbed interface (ribbon) by default;
-- neutral ribbon, active tab in the Microsoft 365 accent color and flat buttons;
-- gray canvas around the page and Start Center colors that follow light or dark mode.
-
-It works on any desktop (GNOME, KDE, XFCE...). The theme uses GTK3 only, with no Qt and no other theme required.
+It runs on GNOME, KDE, XFCE and other desktops. You only need LibreOffice's GTK 3 plugin (`libreoffice-gtk3`); Qt is not used.
 
 ## Install
 
-1. Download `Ribbonize.oxt` from the [latest release](https://github.com/lukasborges/ribbonize/releases/latest) (or build it with `python3 build_oxt.py`, which writes `dist/Ribbonize.oxt`).
-2. In LibreOffice: **Tools → Extension Manager → Add** and pick `Ribbonize.oxt`.
-3. Restart LibreOffice. It asks once whether to use the Ribbon look; answer **Yes** and it restarts with the new look.
+1. Download `Ribbonize.oxt` from the [latest release](https://github.com/lukasborges/ribbonize/releases/latest), or build it with `python3 build_oxt.py` (output in `dist/Ribbonize.oxt`).
+2. In LibreOffice, open **Tools → Extension Manager → Add** and pick the file.
+3. Restart LibreOffice and answer **Yes** when it asks to use the Ribbon look. LibreOffice restarts again with the new look.
 
-The look comes from a GTK theme, which LibreOffice picks before it loads extensions, hence the restart. Turning it on creates, for the current user only and without sudo:
+LibreOffice picks its GTK theme before it loads any extension, so the theme has to be set by whatever starts LibreOffice. Turning the look on creates these files for the current user, without sudo:
 
-- `~/.local/share/themes/Ribbonize`: the GTK theme;
-- `~/.local/share/ribbonize/`: the script that picks light or dark mode when LibreOffice starts;
-- `~/.local/share/applications/libreoffice-*.desktop`: launchers that open LibreOffice through that script, for the system menu and for double-clicking files;
-- `~/.local/bin/libreoffice`, `soffice`, `lowriter`...: the same for LibreOffice started from a terminal. `~/.local/bin` comes before `/usr/bin` in the usual PATH (Fedora, Debian, Ubuntu...); on some systems it only joins the PATH at the next login.
+| Path | Purpose |
+|---|---|
+| `~/.local/share/themes/Ribbonize` | The GTK theme |
+| `~/.local/share/ribbonize/` | Start-up script that selects the light or dark theme |
+| `~/.local/share/applications/libreoffice-*.desktop` | Launchers for the menu and for opening files |
+| `~/.local/bin/libreoffice`, `soffice`, `lowriter`, ... | Commands for the terminal |
 
-Launchers or commands with those names that the user had already customized are left alone and listed.
+`~/.local/bin` comes before `/usr/bin` in the default PATH on Fedora, Debian and Ubuntu. On some systems it is only added at the next login. Launchers or commands with these names that you had already changed are left alone, and the confirmation message lists them.
 
 ## Turning it on or off
 
-The **Ribbon look** button turns the look on or off, and offers to restart LibreOffice. It is on the **Extension** tab of the tabbed interface, and under **Tools → Add-Ons** in the menu interface. Turning it off deletes only what turning it on created.
+Use the **Ribbon look** button on the **Extension** tab (or **Tools → Add-Ons** in the classic menu interface). It offers to restart LibreOffice. Turning the look off deletes only the files listed above.
 
-To uninstall, turn the look off first, then remove the extension in the Extension Manager.
+To uninstall, turn the look off, then remove the extension in the Extension Manager.
 
 ## Dark mode
 
-The mode comes from the system preference (the `org.freedesktop.appearance` portal, or `gsettings`) and is read every time LibreOffice starts. To switch modes, close LibreOffice and open it again.
+LibreOffice reads the system color scheme (the `org.freedesktop.appearance` portal, or `gsettings`) when it starts. After changing it, close and reopen LibreOffice.
 
-The icon theme stays on LibreOffice's automatic choice, which uses light icons in dark mode. A fixed icon theme picked in Tools → Options, such as Colibre, does not switch by itself, and its icons are hard to see in dark mode.
+Keep the icon theme on Automatic in Tools → Options so LibreOffice uses light icons in dark mode. A fixed theme such as Colibre keeps dark icons, which are hard to see.
 
-## Languages
+## Translations
 
-Every text in the extension lives in `i18n/strings.json`, one block per language: the name, the description, the button label and the on and off messages. There are 18 languages today: English, Brazilian and European Portuguese, Spanish, French, German, Italian, Dutch, Polish, Russian, Ukrainian, Czech, Turkish, Swedish, Japanese, Korean, and Simplified and Traditional Chinese.
+The texts are in `i18n/strings.json`, one block per language. There are 18: English, Brazilian and European Portuguese, Spanish, French, German, Italian, Dutch, Polish, Russian, Ukrainian, Czech, Turkish, Swedish, Japanese, Korean, and Simplified and Traditional Chinese. Only Brazilian Portuguese has been checked by a native speaker.
 
-The extension looks for the exact interface language (`pt-BR`), then the language without its region (`pt`), and falls back to English. To add a language, copy the `en-US` block, change its key to the language code (`ca`, `el`, `hu`...) and translate the seven texts. `build_oxt.py` refuses a block with a missing text. Apart from Brazilian Portuguese, the translations have not been reviewed by native speakers yet.
+The extension uses the exact interface language (`pt-BR`), then the language alone (`pt`), then English. To add a language, copy the `en-US` block, change the key to the language code (`ca`, `el`, `hu`...) and translate the seven texts. `build_oxt.py` stops if a text is missing.
 
-## Optional
+## Applying it to every user
 
-### For every user of a computer
-
-The look only applies to users who turned it on. An administrator can apply it to every user, and to every way of starting LibreOffice:
+An administrator can turn the look on for every user of a computer, however LibreOffice is started:
 
 ```bash
 sudo ./system-hook.sh install
 ```
 
-The script copies the theme to `/usr/share/themes/Ribbonize` and writes the same variables to `program/ooenv`, a file that LibreOffice's `soffice` script reads before starting the program. A LibreOffice update keeps that file, because no package owns it. To undo:
+This copies the theme to `/usr/share/themes/Ribbonize` and writes the variables to LibreOffice's `program/ooenv`, which the `soffice` script reads at start-up. No package owns that file, so LibreOffice updates keep it. To undo:
 
 ```bash
 sudo ./system-hook.sh remove
 ```
 
-### Microsoft fonts
+## Microsoft fonts
 
-Their license does not allow redistribution, so the fonts are not part of the extension. This script downloads the original installers (from the corefonts and mscorefonts2 projects on SourceForge), checks the SHA-256 of each one and installs the fonts into `~/.local/share/fonts/msttcore`, without sudo:
+Their license does not allow redistribution, so the extension does not include them. `microsoft-fonts.sh` downloads the original installers from the corefonts and mscorefonts2 projects on SourceForge, checks each SHA-256 and installs the fonts into `~/.local/share/fonts/msttcore`, without sudo. It needs `cabextract`.
 
 ```bash
 ./microsoft-fonts.sh
 ```
 
-It needs `cabextract`. Without these fonts, LibreOffice uses Carlito and Caladea, which have the same metrics as Calibri and Cambria.
+Without these fonts LibreOffice uses Carlito and Caladea, which have the same metrics as Calibri and Cambria.
 
 ## Known limits
 
-- **Inactive tabs:** their labels use the same color as the rest of the interface text, so the blue tab strip with white labels of the Microsoft 365 Colorful theme is not possible.
-- **Sidebar:** LibreOffice paints the gray square behind each section's options button itself, and the theme cannot reach it.
-- **XWayland:** LibreOffice runs through XWayland (`GDK_BACKEND=x11`). On native Wayland it redraws the hovered active tab without its active state, so the tab vanishes or gets a double border.
-- **First program opened:** all LibreOffice programs run in one process, and the first one opened decides the look of the others. If LibreOffice is opened some other way, without the theme (another program calling it by its full path, for example), the programs opened after it have no theme either.
-- **Flatpak and Snap:** these builds do not use the system launchers and are not supported.
+- Inactive tab labels use the same color as all other interface text, so the blue tab strip with white labels from the Microsoft 365 Colorful theme can't be reproduced.
+- In the sidebar, LibreOffice paints the gray square behind each section's options button itself. The theme can't change it.
+- LibreOffice runs through XWayland (`GDK_BACKEND=x11`). On native Wayland it redraws the active tab under the mouse as an inactive one, so the tab disappears or gets a double border.
+- All LibreOffice programs share one process, and the first one started sets the look for the rest. If something starts LibreOffice by its full path, bypassing the launchers, the programs opened after it have no theme either.
+- Flatpak and Snap builds don't use the system launchers and aren't supported.
 
-## Layout
+## Repository layout
 
 | Path | Contents |
 |---|---|
-| `theme/Ribbonize/gtk-3.0/` | GTK3 theme. `ribbonize.css` holds the rules; `gtk.css` (light) and `gtk-dark.css` (dark) hold the colors and import the Adwaita theme built into GTK. |
-| `i18n/strings.json` | The extension's texts in each language. |
-| `extension/description.xml`, `extension/registry/` | LibreOffice defaults: tabbed interface, ribbon without the module blue, buttons and the start-up event. The `@...@` markers are filled from `i18n/strings.json`. |
-| `extension/basic/Activation.bas` | The on/off button and the per-mode colors (Start Center, canvas around the page), in Basic. Becomes the `Ribbonize` library in the `.oxt`. |
-| `extension/launcher/` | `ribbonize-env.sh`, which picks the mode and sets the variables; `open-libreoffice.sh`, used by the launchers; `restart.sh`, which reopens LibreOffice after it closes. |
-| `build_oxt.py` | Builds `dist/Ribbonize.oxt`, with the translated texts and the generated `Translations` Basic module. |
-| `system-hook.sh` | Optional system-wide hook (sudo). |
-| `microsoft-fonts.sh` | Optional Microsoft fonts installer (per user). |
+| `theme/Ribbonize/gtk-3.0/` | GTK 3 theme: rules in `ribbonize.css`, colors in `gtk.css` (light) and `gtk-dark.css` (dark), both based on GTK's built-in Adwaita |
+| `i18n/strings.json` | Texts in each language |
+| `extension/description.xml`, `extension/registry/` | Extension metadata, LibreOffice defaults, the button and the start-up event. `build_oxt.py` fills the `@...@` markers from `i18n/strings.json` |
+| `extension/basic/Activation.bas` | Basic code for the button and the per-mode colors of the Start Center and the area around the page |
+| `extension/launcher/` | `ribbonize-env.sh` sets the variables, `open-libreoffice.sh` is used by the launchers, `restart.sh` reopens LibreOffice |
+| `build_oxt.py` | Builds `dist/Ribbonize.oxt` |
+| `system-hook.sh` | System-wide setup (sudo) |
+| `microsoft-fonts.sh` | Microsoft fonts installer (per user) |
 
 ## License
 
-[Mozilla Public License 2.0](LICENSE), the same license as LibreOffice. Published by [lukasborges](https://github.com/lukasborges).
+[Mozilla Public License 2.0](LICENSE), the same license as LibreOffice. Maintained by [lukasborges](https://github.com/lukasborges).
