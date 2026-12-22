@@ -88,4 +88,4 @@ Without these fonts LibreOffice uses Carlito and Caladea, which have the same me
 
 ## License
 
-[Mozilla Public License 2.0](LICENSE), the same license as LibreOffice. Maintained by [lukasborges](https://github.com/lukasborges).
+Licensed under the [MPL-2.0](LICENSE).
