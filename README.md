@@ -73,19 +73,6 @@ Without these fonts LibreOffice uses Carlito and Caladea, which have the same me
 - All LibreOffice programs share one process, and the first one started sets the look for the rest. If something starts LibreOffice by its full path, bypassing the launchers, the programs opened after it have no theme either.
 - Flatpak and Snap builds don't use the system launchers and aren't supported.
 
-## Repository layout
-
-| Path | Contents |
-|---|---|
-| `theme/Ribbonize/gtk-3.0/` | GTK 3 theme: rules in `ribbonize.css`, colors in `gtk.css` (light) and `gtk-dark.css` (dark), both based on GTK's built-in Adwaita |
-| `i18n/strings.json` | Texts in each language |
-| `extension/description.xml`, `extension/registry/` | Extension metadata, LibreOffice defaults, the button and the start-up event. `build_oxt.py` fills the `@...@` markers from `i18n/strings.json` |
-| `extension/basic/Activation.bas` | Basic code for the button and the per-mode colors of the Start Center and the area around the page |
-| `extension/launcher/` | `ribbonize-env.sh` sets the variables, `open-libreoffice.sh` is used by the launchers, `restart.sh` reopens LibreOffice |
-| `build_oxt.py` | Builds `dist/Ribbonize.oxt` |
-| `system-hook.sh` | System-wide setup (sudo) |
-| `microsoft-fonts.sh` | Microsoft fonts installer (per user) |
-
 ## License
 
 Licensed under the [MPL-2.0](LICENSE).
