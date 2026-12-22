@@ -2,76 +2,53 @@
 
 ![LibreOffice Writer with Ribbonize](docs/screenshot.png)
 
-Ribbonize makes LibreOffice on Linux look like Microsoft 365. It switches LibreOffice to the tabbed interface and adds a GTK 3 theme with a light gray ribbon, flat buttons and the active tab underlined in blue. It follows the system's light or dark mode.
+Ribbonize makes LibreOffice on Linux look like Microsoft 365, in light and dark mode. It works on GNOME, KDE, XFCE and other desktops.
 
-It runs on GNOME, KDE, XFCE and other desktops. You only need LibreOffice's GTK 3 plugin (`libreoffice-gtk3`); Qt is not used.
+## Requirements
+
+LibreOffice with its GTK 3 plugin:
+
+```bash
+sudo dnf install libreoffice-gtk3    # Fedora
+sudo apt install libreoffice-gtk3    # Debian, Ubuntu
+```
+
+The Flatpak and Snap versions of LibreOffice are not supported.
 
 ## Install
 
-1. Download `Ribbonize.oxt` from the [latest release](https://github.com/lukasborges/ribbonize/releases/latest), or build it with `python3 build_oxt.py` (output in `dist/Ribbonize.oxt`).
+1. Download `Ribbonize.oxt` from the [latest release](https://github.com/lukasborges/ribbonize/releases/latest).
 2. In LibreOffice, open **Tools → Extension Manager → Add** and pick the file.
-3. Restart LibreOffice and answer **Yes** when it asks to use the Ribbon look. LibreOffice restarts again with the new look.
+3. Restart LibreOffice and answer **Yes** when it asks to use the Ribbon look.
 
-LibreOffice picks its GTK theme before it loads any extension, so the theme has to be set by whatever starts LibreOffice. Turning the look on creates these files for the current user, without sudo:
-
-| Path | Purpose |
-|---|---|
-| `~/.local/share/themes/Ribbonize` | The GTK theme |
-| `~/.local/share/ribbonize/` | Start-up script that selects the light or dark theme |
-| `~/.local/share/applications/libreoffice-*.desktop` | Launchers for the menu and for opening files |
-| `~/.local/bin/libreoffice`, `soffice`, `lowriter`, ... | Commands for the terminal |
-
-`~/.local/bin` comes before `/usr/bin` in the default PATH on Fedora, Debian and Ubuntu. On some systems it is only added at the next login. Launchers or commands with these names that you had already changed are left alone, and the confirmation message lists them.
+LibreOffice restarts once more and opens with the new look, whether you start it from the menu, by opening a file or from the terminal.
 
 ## Turning it on or off
 
-Use the **Ribbon look** button on the **Extension** tab (or **Tools → Add-Ons** in the classic menu interface). It offers to restart LibreOffice. Turning the look off deletes only the files listed above.
+Use the **Ribbon look** button on the **Extension** tab. LibreOffice offers to restart to apply the change.
 
-To uninstall, turn the look off, then remove the extension in the Extension Manager.
+To uninstall, turn the look off first, then remove the extension in the Extension Manager.
 
 ## Dark mode
 
-LibreOffice reads the system color scheme (the `org.freedesktop.appearance` portal, or `gsettings`) when it starts. After changing it, close and reopen LibreOffice.
+LibreOffice follows the system's light or dark mode when it starts. After switching the mode, close and reopen LibreOffice.
 
-Keep the icon theme on Automatic in Tools → Options so LibreOffice uses light icons in dark mode. A fixed theme such as Colibre keeps dark icons, which are hard to see.
+In dark mode, keep **Tools → Options → View → Icon theme** on **Automatic**, or the icons will be hard to see.
 
-## Translations
+## Microsoft fonts (optional)
 
-The texts are in `i18n/strings.json`, one block per language. There are 18: English, Brazilian and European Portuguese, Spanish, French, German, Italian, Dutch, Polish, Russian, Ukrainian, Czech, Turkish, Swedish, Japanese, Korean, and Simplified and Traditional Chinese. Only Brazilian Portuguese has been checked by a native speaker.
-
-The extension uses the exact interface language (`pt-BR`), then the language alone (`pt`), then English. To add a language, copy the `en-US` block, change the key to the language code (`ca`, `el`, `hu`...) and translate the seven texts. `build_oxt.py` stops if a text is missing.
-
-## Applying it to every user
-
-An administrator can turn the look on for every user of a computer, however LibreOffice is started:
+Documents made in Microsoft Office often use Calibri, Arial or Times New Roman. To install these fonts for your user, download [microsoft-fonts.sh](microsoft-fonts.sh) and run it (it needs `cabextract`):
 
 ```bash
-sudo ./system-hook.sh install
+bash microsoft-fonts.sh
 ```
 
-This copies the theme to `/usr/share/themes/Ribbonize` and writes the variables to LibreOffice's `program/ooenv`, which the `soffice` script reads at start-up. No package owns that file, so LibreOffice updates keep it. To undo:
-
-```bash
-sudo ./system-hook.sh remove
-```
-
-## Microsoft fonts
-
-Their license does not allow redistribution, so the extension does not include them. `microsoft-fonts.sh` downloads the original installers from the corefonts and mscorefonts2 projects on SourceForge, checks each SHA-256 and installs the fonts into `~/.local/share/fonts/msttcore`, without sudo. It needs `cabextract`.
-
-```bash
-./microsoft-fonts.sh
-```
-
-Without these fonts LibreOffice uses Carlito and Caladea, which have the same metrics as Calibri and Cambria.
+Without them, LibreOffice uses look-alike fonts with the same sizes, so the page layout stays the same.
 
 ## Known limits
 
-- Inactive tab labels use the same color as all other interface text, so the blue tab strip with white labels from the Microsoft 365 Colorful theme can't be reproduced.
-- In the sidebar, LibreOffice paints the gray square behind each section's options button itself. The theme can't change it.
-- LibreOffice runs through XWayland (`GDK_BACKEND=x11`). On native Wayland it redraws the active tab under the mouse as an inactive one, so the tab disappears or gets a double border.
-- All LibreOffice programs share one process, and the first one started sets the look for the rest. If something starts LibreOffice by its full path, bypassing the launchers, the programs opened after it have no theme either.
-- Flatpak and Snap builds don't use the system launchers and aren't supported.
+- If another program starts LibreOffice, the look may be missing until you close LibreOffice and open it again from the menu.
+- The colorful version of Microsoft 365, with a blue tab strip, is not available.
 
 ## License
 
