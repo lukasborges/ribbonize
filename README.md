@@ -6,11 +6,11 @@ Ribbonize makes LibreOffice on Linux look like Microsoft 365, in light and dark 
 
 ## Requirements
 
-LibreOffice with its GTK 3 plugin:
+LibreOffice with its GTK 3 plugin and Python support:
 
 ```bash
 sudo dnf install libreoffice-gtk3    # Fedora
-sudo apt install libreoffice-gtk3    # Debian, Ubuntu
+sudo apt install libreoffice-gtk3 libreoffice-script-provider-python    # Debian, Ubuntu
 ```
 
 The Flatpak and Snap versions of LibreOffice are not supported.
@@ -25,7 +25,7 @@ LibreOffice restarts once more and opens with the new look, whether you start it
 
 ## Turning it on or off
 
-Use the **Ribbon look** button on the **Extension** tab. LibreOffice offers to restart to apply the change.
+Go to **Tools → Options → LibreOffice → Ribbon look**, check or uncheck **Use the Ribbon look** and click **OK**. The change applies the next time LibreOffice starts.
 
 To uninstall, turn the look off first, then remove the extension in the Extension Manager.
 

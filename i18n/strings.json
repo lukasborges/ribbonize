@@ -1,182 +1,218 @@
 {
   "en-US": {
     "name": "Ribbonize",
-    "summary": "Makes LibreOffice on Linux look like Microsoft 365, in light and dark mode. Requires the LibreOffice GTK 3 plugin (libreoffice-gtk3).\n\nAfter installing, restart LibreOffice and answer Yes when it asks. The “Ribbon look” button on the Extension tab (or under Tools ▸ Add-Ons) turns it on or off later.",
+    "summary": "Makes LibreOffice on Linux look like Microsoft 365, in light and dark mode. Requires the LibreOffice GTK 3 plugin (libreoffice-gtk3).\n\nAfter installing, restart LibreOffice and answer Yes when it asks. To turn it on or off later, go to Tools ▸ Options ▸ LibreOffice ▸ Ribbon look.",
     "toggle": "Ribbon look",
     "enabled": "Ribbon look enabled.",
     "enabled_except": "Ribbon look enabled, except for these launchers, which had already been customized:",
     "disabled": "Ribbon look disabled.",
-    "ask": "Use the Ribbon look in LibreOffice?\n\nLibreOffice will restart to apply it. You can turn it on or off later with the “Ribbon look” button on the Extension tab.",
-    "restart_now": "Restart LibreOffice now to apply it?"
+    "ask": "Use the Ribbon look in LibreOffice?\n\nLibreOffice will restart to apply it. You can turn it on or off later in Tools ▸ Options ▸ LibreOffice ▸ Ribbon look.",
+    "page_text": "Makes LibreOffice look like Microsoft 365. The change applies the next time LibreOffice starts.",
+    "restart_later": "Close and reopen LibreOffice to apply it.",
+    "page_checkbox": "Use the Ribbon look"
   },
   "pt-BR": {
     "name": "Ribbonize",
-    "summary": "Deixa o LibreOffice no Linux com o visual do Microsoft 365, nos modos claro e escuro. Requer o plugin GTK 3 do LibreOffice (libreoffice-gtk3).\n\nDepois de instalar, reinicie o LibreOffice e responda Sim quando ele perguntar. O botão “Visual Ribbon” na aba Extensão (ou em Ferramentas ▸ Complementos) liga ou desliga depois.",
+    "summary": "Deixa o LibreOffice no Linux com o visual do Microsoft 365, nos modos claro e escuro. Requer o plugin GTK 3 do LibreOffice (libreoffice-gtk3).\n\nDepois de instalar, reinicie o LibreOffice e responda Sim quando ele perguntar. Para ligar ou desligar depois, vá em Ferramentas ▸ Opções ▸ LibreOffice ▸ Visual Ribbon.",
     "toggle": "Visual Ribbon",
     "enabled": "Visual Ribbon ativado.",
     "enabled_except": "Visual Ribbon ativado, menos nestes lançadores, que já tinham sido personalizados:",
     "disabled": "Visual Ribbon desativado.",
-    "ask": "Usar o visual Ribbon no LibreOffice?\n\nO LibreOffice vai reiniciar para aplicar. Depois, você pode ligar ou desligar pelo botão “Visual Ribbon” na aba Extensão.",
-    "restart_now": "Reiniciar o LibreOffice agora para aplicar?"
+    "ask": "Usar o visual Ribbon no LibreOffice?\n\nO LibreOffice vai reiniciar para aplicar. Depois, você pode ligar ou desligar em Ferramentas ▸ Opções ▸ LibreOffice ▸ Visual Ribbon.",
+    "page_text": "Deixa o LibreOffice com o visual do Microsoft 365. A mudança vale na próxima vez que o LibreOffice abrir.",
+    "restart_later": "Feche e abra o LibreOffice de novo para aplicar.",
+    "page_checkbox": "Usar o visual Ribbon"
   },
   "pt": {
     "name": "Ribbonize",
-    "summary": "Dá ao LibreOffice no Linux o aspeto do Microsoft 365, nos modos claro e escuro. Requer o plugin GTK 3 do LibreOffice (libreoffice-gtk3).\n\nDepois de instalar, reinicie o LibreOffice e responda Sim quando ele perguntar. O botão “Aspeto Ribbon” no separador Extensão (ou em Ferramentas ▸ Suplementos) liga-o ou desliga-o mais tarde.",
+    "summary": "Dá ao LibreOffice no Linux o aspeto do Microsoft 365, nos modos claro e escuro. Requer o plugin GTK 3 do LibreOffice (libreoffice-gtk3).\n\nDepois de instalar, reinicie o LibreOffice e responda Sim quando ele perguntar. Para o ligar ou desligar mais tarde, vá a Ferramentas ▸ Opções ▸ LibreOffice ▸ Aspeto Ribbon.",
     "toggle": "Aspeto Ribbon",
     "enabled": "Aspeto Ribbon ativado.",
     "enabled_except": "Aspeto Ribbon ativado, exceto nestes lançadores, que já tinham sido personalizados:",
     "disabled": "Aspeto Ribbon desativado.",
-    "ask": "Usar o aspeto Ribbon no LibreOffice?\n\nO LibreOffice vai reiniciar para o aplicar. Mais tarde, pode ligá-lo ou desligá-lo com o botão “Aspeto Ribbon” no separador Extensão.",
-    "restart_now": "Reiniciar o LibreOffice agora para aplicar?"
+    "ask": "Usar o aspeto Ribbon no LibreOffice?\n\nO LibreOffice vai reiniciar para o aplicar. Mais tarde, pode ligá-lo ou desligá-lo em Ferramentas ▸ Opções ▸ LibreOffice ▸ Aspeto Ribbon.",
+    "page_text": "Dá ao LibreOffice o aspeto do Microsoft 365. A alteração aplica-se da próxima vez que o LibreOffice abrir.",
+    "restart_later": "Feche e volte a abrir o LibreOffice para o aplicar.",
+    "page_checkbox": "Usar o aspeto Ribbon"
   },
   "es": {
     "name": "Ribbonize",
-    "summary": "Da a LibreOffice en Linux el aspecto de Microsoft 365, en modo claro y oscuro. Requiere el complemento GTK 3 de LibreOffice (libreoffice-gtk3).\n\nDespués de instalarla, reinicie LibreOffice y responda Sí cuando lo pregunte. El botón «Aspecto Ribbon» de la pestaña Extensión (o en Herramientas ▸ Complementos) lo activa o desactiva más adelante.",
+    "summary": "Da a LibreOffice en Linux el aspecto de Microsoft 365, en modo claro y oscuro. Requiere el complemento GTK 3 de LibreOffice (libreoffice-gtk3).\n\nDespués de instalarla, reinicie LibreOffice y responda Sí cuando lo pregunte. Para activarlo o desactivarlo más adelante, vaya a Herramientas ▸ Opciones ▸ LibreOffice ▸ Aspecto Ribbon.",
     "toggle": "Aspecto Ribbon",
     "enabled": "Aspecto Ribbon activado.",
     "enabled_except": "Aspecto Ribbon activado, salvo en estos lanzadores, que ya estaban personalizados:",
     "disabled": "Aspecto Ribbon desactivado.",
-    "ask": "¿Usar el aspecto Ribbon en LibreOffice?\n\nLibreOffice se reiniciará para aplicarlo. Más adelante puede activarlo o desactivarlo con el botón «Aspecto Ribbon» de la pestaña Extensión.",
-    "restart_now": "¿Reiniciar LibreOffice ahora para aplicarlo?"
+    "ask": "¿Usar el aspecto Ribbon en LibreOffice?\n\nLibreOffice se reiniciará para aplicarlo. Más adelante puede activarlo o desactivarlo en Herramientas ▸ Opciones ▸ LibreOffice ▸ Aspecto Ribbon.",
+    "page_text": "Da a LibreOffice el aspecto de Microsoft 365. El cambio se aplica la próxima vez que se inicie LibreOffice.",
+    "restart_later": "Cierre y vuelva a abrir LibreOffice para aplicarlo.",
+    "page_checkbox": "Usar el aspecto Ribbon"
   },
   "fr": {
     "name": "Ribbonize",
-    "summary": "Donne à LibreOffice sous Linux l’apparence de Microsoft 365, en mode clair et sombre. Nécessite le module GTK 3 de LibreOffice (libreoffice-gtk3).\n\nAprès l’installation, redémarrez LibreOffice et répondez Oui quand il le demande. Le bouton « Apparence Ribbon » de l’onglet Extension (ou Outils ▸ Add-ons) l’active ou la désactive ensuite.",
+    "summary": "Donne à LibreOffice sous Linux l’apparence de Microsoft 365, en mode clair et sombre. Nécessite le module GTK 3 de LibreOffice (libreoffice-gtk3).\n\nAprès l’installation, redémarrez LibreOffice et répondez Oui quand il le demande. Pour l’activer ou la désactiver plus tard, allez dans Outils ▸ Options ▸ LibreOffice ▸ Apparence Ribbon.",
     "toggle": "Apparence Ribbon",
     "enabled": "Apparence Ribbon activée.",
     "enabled_except": "Apparence Ribbon activée, sauf pour ces lanceurs, qui avaient déjà été personnalisés :",
     "disabled": "Apparence Ribbon désactivée.",
-    "ask": "Utiliser l’apparence Ribbon dans LibreOffice ?\n\nLibreOffice va redémarrer pour l’appliquer. Vous pourrez l’activer ou la désactiver plus tard avec le bouton « Apparence Ribbon » de l’onglet Extension.",
-    "restart_now": "Redémarrer LibreOffice maintenant pour l’appliquer ?"
+    "ask": "Utiliser l’apparence Ribbon dans LibreOffice ?\n\nLibreOffice va redémarrer pour l’appliquer. Vous pourrez l’activer ou la désactiver plus tard dans Outils ▸ Options ▸ LibreOffice ▸ Apparence Ribbon.",
+    "page_text": "Donne à LibreOffice l’apparence de Microsoft 365. Le changement s’applique au prochain démarrage de LibreOffice.",
+    "restart_later": "Fermez puis rouvrez LibreOffice pour l’appliquer.",
+    "page_checkbox": "Utiliser l’apparence Ribbon"
   },
   "de": {
     "name": "Ribbonize",
-    "summary": "Gibt LibreOffice unter Linux die Optik von Microsoft 365, im hellen und dunklen Modus. Benötigt das GTK‑3‑Plugin von LibreOffice (libreoffice-gtk3).\n\nStarten Sie LibreOffice nach der Installation neu und antworten Sie mit Ja, wenn es fragt. Die Schaltfläche „Ribbon-Optik“ im Register Erweiterung (oder unter Extras ▸ Add-ons) schaltet sie später ein oder aus.",
+    "summary": "Gibt LibreOffice unter Linux die Optik von Microsoft 365, im hellen und dunklen Modus. Benötigt das GTK‑3‑Plugin von LibreOffice (libreoffice-gtk3).\n\nStarten Sie LibreOffice nach der Installation neu und antworten Sie mit Ja, wenn es fragt. Ein- oder ausschalten können Sie sie später unter Extras ▸ Optionen ▸ LibreOffice ▸ Ribbon-Optik.",
     "toggle": "Ribbon-Optik",
     "enabled": "Ribbon-Optik aktiviert.",
     "enabled_except": "Ribbon-Optik aktiviert, außer für diese Starter, die bereits angepasst waren:",
     "disabled": "Ribbon-Optik deaktiviert.",
-    "ask": "Die Ribbon-Optik in LibreOffice verwenden?\n\nLibreOffice wird dazu neu gestartet. Später können Sie sie mit der Schaltfläche „Ribbon-Optik“ im Register Erweiterung ein- oder ausschalten.",
-    "restart_now": "LibreOffice jetzt neu starten, um es anzuwenden?"
+    "ask": "Die Ribbon-Optik in LibreOffice verwenden?\n\nLibreOffice wird dazu neu gestartet. Später können Sie sie unter Extras ▸ Optionen ▸ LibreOffice ▸ Ribbon-Optik ein- oder ausschalten.",
+    "page_text": "Gibt LibreOffice die Optik von Microsoft 365. Die Änderung gilt beim nächsten Start von LibreOffice.",
+    "restart_later": "Schließen Sie LibreOffice und öffnen Sie es erneut, um sie anzuwenden.",
+    "page_checkbox": "Ribbon-Optik verwenden"
   },
   "it": {
     "name": "Ribbonize",
-    "summary": "Dà a LibreOffice su Linux l’aspetto di Microsoft 365, in modalità chiara e scura. Richiede il plugin GTK 3 di LibreOffice (libreoffice-gtk3).\n\nDopo l’installazione, riavvia LibreOffice e rispondi Sì quando lo chiede. Il pulsante «Aspetto Ribbon» nella scheda Estensione (o in Strumenti ▸ Componenti aggiuntivi) lo attiva o disattiva in seguito.",
+    "summary": "Dà a LibreOffice su Linux l’aspetto di Microsoft 365, in modalità chiara e scura. Richiede il plugin GTK 3 di LibreOffice (libreoffice-gtk3).\n\nDopo l’installazione, riavvia LibreOffice e rispondi Sì quando lo chiede. Per attivarlo o disattivarlo in seguito, vai in Strumenti ▸ Opzioni ▸ LibreOffice ▸ Aspetto Ribbon.",
     "toggle": "Aspetto Ribbon",
     "enabled": "Aspetto Ribbon attivato.",
     "enabled_except": "Aspetto Ribbon attivato, tranne che per questi lanciatori, che erano già stati personalizzati:",
     "disabled": "Aspetto Ribbon disattivato.",
-    "ask": "Usare l’aspetto Ribbon in LibreOffice?\n\nLibreOffice verrà riavviato per applicarlo. In seguito potrai attivarlo o disattivarlo con il pulsante «Aspetto Ribbon» nella scheda Estensione.",
-    "restart_now": "Riavviare LibreOffice ora per applicarlo?"
+    "ask": "Usare l’aspetto Ribbon in LibreOffice?\n\nLibreOffice verrà riavviato per applicarlo. In seguito potrai attivarlo o disattivarlo in Strumenti ▸ Opzioni ▸ LibreOffice ▸ Aspetto Ribbon.",
+    "page_text": "Dà a LibreOffice l’aspetto di Microsoft 365. La modifica si applica al prossimo avvio di LibreOffice.",
+    "restart_later": "Chiudi e riapri LibreOffice per applicarlo.",
+    "page_checkbox": "Usa l’aspetto Ribbon"
   },
   "nl": {
     "name": "Ribbonize",
-    "summary": "Geeft LibreOffice op Linux het uiterlijk van Microsoft 365, in lichte en donkere modus. Vereist de GTK 3-plug-in van LibreOffice (libreoffice-gtk3).\n\nStart LibreOffice na de installatie opnieuw en antwoord Ja wanneer erom gevraagd wordt. Met de knop ‘Ribbon-uiterlijk’ op het tabblad Extensie (of onder Extra ▸ Add-ons) schakelt u het later in of uit.",
+    "summary": "Geeft LibreOffice op Linux het uiterlijk van Microsoft 365, in lichte en donkere modus. Vereist de GTK 3-plug-in van LibreOffice (libreoffice-gtk3).\n\nStart LibreOffice na de installatie opnieuw en antwoord Ja wanneer erom gevraagd wordt. Later in- of uitschakelen doet u via Extra ▸ Opties ▸ LibreOffice ▸ Ribbon-uiterlijk.",
     "toggle": "Ribbon-uiterlijk",
     "enabled": "Ribbon-uiterlijk ingeschakeld.",
     "enabled_except": "Ribbon-uiterlijk ingeschakeld, behalve voor deze starters, die al aangepast waren:",
     "disabled": "Ribbon-uiterlijk uitgeschakeld.",
-    "ask": "Het Ribbon-uiterlijk in LibreOffice gebruiken?\n\nLibreOffice wordt opnieuw gestart om het toe te passen. Later kunt u het in- of uitschakelen met de knop ‘Ribbon-uiterlijk’ op het tabblad Extensie.",
-    "restart_now": "LibreOffice nu opnieuw starten om het toe te passen?"
+    "ask": "Het Ribbon-uiterlijk in LibreOffice gebruiken?\n\nLibreOffice wordt opnieuw gestart om het toe te passen. Later kunt u het in- of uitschakelen via Extra ▸ Opties ▸ LibreOffice ▸ Ribbon-uiterlijk.",
+    "page_text": "Geeft LibreOffice het uiterlijk van Microsoft 365. De wijziging geldt vanaf de volgende keer dat LibreOffice start.",
+    "restart_later": "Sluit LibreOffice en open het opnieuw om het toe te passen.",
+    "page_checkbox": "Ribbon-uiterlijk gebruiken"
   },
   "pl": {
     "name": "Ribbonize",
-    "summary": "Nadaje LibreOffice w systemie Linux wygląd Microsoft 365, w trybie jasnym i ciemnym. Wymaga wtyczki GTK 3 LibreOffice (libreoffice-gtk3).\n\nPo instalacji uruchom ponownie LibreOffice i odpowiedz Tak, gdy zapyta. Przycisk „Wygląd Ribbon” na karcie Rozszerzenie (lub w Narzędzia ▸ Dodatki) włącza go lub wyłącza później.",
+    "summary": "Nadaje LibreOffice w systemie Linux wygląd Microsoft 365, w trybie jasnym i ciemnym. Wymaga wtyczki GTK 3 LibreOffice (libreoffice-gtk3).\n\nPo instalacji uruchom ponownie LibreOffice i odpowiedz Tak, gdy zapyta. Aby później go włączyć lub wyłączyć, przejdź do Narzędzia ▸ Opcje ▸ LibreOffice ▸ Wygląd Ribbon.",
     "toggle": "Wygląd Ribbon",
     "enabled": "Wygląd Ribbon włączony.",
     "enabled_except": "Wygląd Ribbon włączony, z wyjątkiem tych programów uruchamiających, które były już dostosowane:",
     "disabled": "Wygląd Ribbon wyłączony.",
-    "ask": "Używać wyglądu Ribbon w LibreOffice?\n\nLibreOffice uruchomi się ponownie, aby go zastosować. Później można go włączyć lub wyłączyć przyciskiem „Wygląd Ribbon” na karcie Rozszerzenie.",
-    "restart_now": "Uruchomić ponownie LibreOffice teraz, aby to zastosować?"
+    "ask": "Używać wyglądu Ribbon w LibreOffice?\n\nLibreOffice uruchomi się ponownie, aby go zastosować. Później można go włączyć lub wyłączyć w Narzędzia ▸ Opcje ▸ LibreOffice ▸ Wygląd Ribbon.",
+    "page_text": "Nadaje LibreOffice wygląd Microsoft 365. Zmiana zadziała przy następnym uruchomieniu LibreOffice.",
+    "restart_later": "Zamknij i ponownie otwórz LibreOffice, aby go zastosować.",
+    "page_checkbox": "Używaj wyglądu Ribbon"
   },
   "ru": {
     "name": "Ribbonize",
-    "summary": "Придаёт LibreOffice в Linux вид Microsoft 365 в светлом и тёмном режимах. Требуется модуль GTK 3 для LibreOffice (libreoffice-gtk3).\n\nПосле установки перезапустите LibreOffice и ответьте «Да», когда он спросит. Кнопка «Оформление Ribbon» на вкладке «Расширение» (или в меню Сервис ▸ Дополнения) позже включает или выключает его.",
+    "summary": "Придаёт LibreOffice в Linux вид Microsoft 365 в светлом и тёмном режимах. Требуется модуль GTK 3 для LibreOffice (libreoffice-gtk3).\n\nПосле установки перезапустите LibreOffice и ответьте «Да», когда он спросит. Чтобы позже включить или выключить оформление, откройте Сервис ▸ Параметры ▸ LibreOffice ▸ Оформление Ribbon.",
     "toggle": "Оформление Ribbon",
     "enabled": "Оформление Ribbon включено.",
     "enabled_except": "Оформление Ribbon включено, кроме этих ярлыков запуска, которые уже были изменены:",
     "disabled": "Оформление Ribbon отключено.",
-    "ask": "Использовать оформление Ribbon в LibreOffice?\n\nLibreOffice перезапустится, чтобы применить его. Позже его можно включить или выключить кнопкой «Оформление Ribbon» на вкладке «Расширение».",
-    "restart_now": "Перезапустить LibreOffice сейчас, чтобы применить?"
+    "ask": "Использовать оформление Ribbon в LibreOffice?\n\nLibreOffice перезапустится, чтобы применить его. Позже его можно включить или выключить в разделе Сервис ▸ Параметры ▸ LibreOffice ▸ Оформление Ribbon.",
+    "page_text": "Придаёт LibreOffice вид Microsoft 365. Изменение вступит в силу при следующем запуске LibreOffice.",
+    "restart_later": "Закройте и снова откройте LibreOffice, чтобы применить его.",
+    "page_checkbox": "Использовать оформление Ribbon"
   },
   "uk": {
     "name": "Ribbonize",
-    "summary": "Надає LibreOffice у Linux вигляду Microsoft 365 у світлому й темному режимах. Потрібен модуль GTK 3 для LibreOffice (libreoffice-gtk3).\n\nПісля встановлення перезапустіть LibreOffice і дайте відповідь «Так», коли він запитає. Кнопка «Вигляд Ribbon» на вкладці «Розширення» (або в меню Сервіс ▸ Додатки) згодом вмикає чи вимикає його.",
+    "summary": "Надає LibreOffice у Linux вигляду Microsoft 365 у світлому й темному режимах. Потрібен модуль GTK 3 для LibreOffice (libreoffice-gtk3).\n\nПісля встановлення перезапустіть LibreOffice і дайте відповідь «Так», коли він запитає. Щоб пізніше увімкнути або вимкнути вигляд, відкрийте Сервіс ▸ Параметри ▸ LibreOffice ▸ Вигляд Ribbon.",
     "toggle": "Вигляд Ribbon",
     "enabled": "Вигляд Ribbon увімкнено.",
     "enabled_except": "Вигляд Ribbon увімкнено, крім цих ярликів запуску, які вже було змінено:",
     "disabled": "Вигляд Ribbon вимкнено.",
-    "ask": "Використовувати вигляд Ribbon у LibreOffice?\n\nLibreOffice перезапуститься, щоб застосувати його. Пізніше його можна увімкнути або вимкнути кнопкою «Вигляд Ribbon» на вкладці «Розширення».",
-    "restart_now": "Перезапустити LibreOffice зараз, щоб застосувати?"
+    "ask": "Використовувати вигляд Ribbon у LibreOffice?\n\nLibreOffice перезапуститься, щоб застосувати його. Пізніше його можна увімкнути або вимкнути в розділі Сервіс ▸ Параметри ▸ LibreOffice ▸ Вигляд Ribbon.",
+    "page_text": "Надає LibreOffice вигляду Microsoft 365. Зміна набуде чинності під час наступного запуску LibreOffice.",
+    "restart_later": "Закрийте й знову відкрийте LibreOffice, щоб застосувати його.",
+    "page_checkbox": "Використовувати вигляд Ribbon"
   },
   "cs": {
     "name": "Ribbonize",
-    "summary": "Dává LibreOffice v Linuxu vzhled Microsoft 365, ve světlém i tmavém režimu. Vyžaduje modul GTK 3 pro LibreOffice (libreoffice-gtk3).\n\nPo instalaci restartujte LibreOffice a na dotaz odpovězte Ano. Tlačítko „Vzhled Ribbon“ na kartě Rozšíření (nebo v Nástroje ▸ Doplňky) jej později zapne nebo vypne.",
+    "summary": "Dává LibreOffice v Linuxu vzhled Microsoft 365, ve světlém i tmavém režimu. Vyžaduje modul GTK 3 pro LibreOffice (libreoffice-gtk3).\n\nPo instalaci restartujte LibreOffice a na dotaz odpovězte Ano. Později jej zapnete nebo vypnete v Nástroje ▸ Možnosti ▸ LibreOffice ▸ Vzhled Ribbon.",
     "toggle": "Vzhled Ribbon",
     "enabled": "Vzhled Ribbon zapnut.",
     "enabled_except": "Vzhled Ribbon zapnut, kromě těchto spouštěčů, které už byly upravené:",
     "disabled": "Vzhled Ribbon vypnut.",
-    "ask": "Používat vzhled Ribbon v LibreOffice?\n\nLibreOffice se kvůli tomu restartuje. Později jej můžete zapnout nebo vypnout tlačítkem „Vzhled Ribbon“ na kartě Rozšíření.",
-    "restart_now": "Restartovat LibreOffice nyní, aby se změna projevila?"
+    "ask": "Používat vzhled Ribbon v LibreOffice?\n\nLibreOffice se kvůli tomu restartuje. Později jej můžete zapnout nebo vypnout v Nástroje ▸ Možnosti ▸ LibreOffice ▸ Vzhled Ribbon.",
+    "page_text": "Dává LibreOffice vzhled Microsoft 365. Změna se projeví při příštím spuštění LibreOffice.",
+    "restart_later": "Zavřete a znovu otevřete LibreOffice, aby se projevil.",
+    "page_checkbox": "Používat vzhled Ribbon"
   },
   "tr": {
     "name": "Ribbonize",
-    "summary": "Linux’taki LibreOffice’e açık ve koyu modda Microsoft 365 görünümü verir. LibreOffice GTK 3 eklentisi (libreoffice-gtk3) gerekir.\n\nKurduktan sonra LibreOffice’i yeniden başlatın ve sorduğunda Evet deyin. Uzantı sekmesindeki (veya Araçlar ▸ Eklentiler altındaki) “Ribbon görünümü” düğmesi daha sonra açıp kapatır.",
+    "summary": "Linux’taki LibreOffice’e açık ve koyu modda Microsoft 365 görünümü verir. LibreOffice GTK 3 eklentisi (libreoffice-gtk3) gerekir.\n\nKurduktan sonra LibreOffice’i yeniden başlatın ve sorduğunda Evet deyin. Daha sonra açıp kapatmak için Araçlar ▸ Seçenekler ▸ LibreOffice ▸ Ribbon görünümü bölümüne gidin.",
     "toggle": "Ribbon görünümü",
     "enabled": "Ribbon görünümü etkinleştirildi.",
     "enabled_except": "Ribbon görünümü etkinleştirildi; daha önce özelleştirilmiş olan şu başlatıcılar hariç:",
     "disabled": "Ribbon görünümü devre dışı bırakıldı.",
-    "ask": "LibreOffice’te Ribbon görünümü kullanılsın mı?\n\nUygulamak için LibreOffice yeniden başlatılacak. Daha sonra Uzantı sekmesindeki “Ribbon görünümü” düğmesiyle açıp kapatabilirsiniz.",
-    "restart_now": "Uygulamak için LibreOffice şimdi yeniden başlatılsın mı?"
+    "ask": "LibreOffice’te Ribbon görünümü kullanılsın mı?\n\nUygulamak için LibreOffice yeniden başlatılacak. Daha sonra Araçlar ▸ Seçenekler ▸ LibreOffice ▸ Ribbon görünümü bölümünden açıp kapatabilirsiniz.",
+    "page_text": "LibreOffice’e Microsoft 365 görünümü verir. Değişiklik, LibreOffice bir sonraki açılışında uygulanır.",
+    "restart_later": "Uygulamak için LibreOffice’i kapatıp yeniden açın.",
+    "page_checkbox": "Ribbon görünümünü kullan"
   },
   "sv": {
     "name": "Ribbonize",
-    "summary": "Ger LibreOffice på Linux utseendet från Microsoft 365, i ljust och mörkt läge. Kräver LibreOffice GTK 3-insticksprogram (libreoffice-gtk3).\n\nStarta om LibreOffice efter installationen och svara Ja när det frågar. Knappen ”Ribbon-utseende” på fliken Tillägg (eller under Verktyg ▸ Tilläggsprogram) slår på eller av det senare.",
+    "summary": "Ger LibreOffice på Linux utseendet från Microsoft 365, i ljust och mörkt läge. Kräver LibreOffice GTK 3-insticksprogram (libreoffice-gtk3).\n\nStarta om LibreOffice efter installationen och svara Ja när det frågar. Du slår på eller av det senare under Verktyg ▸ Alternativ ▸ LibreOffice ▸ Ribbon-utseende.",
     "toggle": "Ribbon-utseende",
     "enabled": "Ribbon-utseende aktiverat.",
     "enabled_except": "Ribbon-utseende aktiverat, utom för dessa startare, som redan hade anpassats:",
     "disabled": "Ribbon-utseende inaktiverat.",
-    "ask": "Använda Ribbon-utseendet i LibreOffice?\n\nLibreOffice startas om för att tillämpa det. Senare kan du slå på eller av det med knappen ”Ribbon-utseende” på fliken Tillägg.",
-    "restart_now": "Starta om LibreOffice nu för att tillämpa det?"
+    "ask": "Använda Ribbon-utseendet i LibreOffice?\n\nLibreOffice startas om för att tillämpa det. Senare kan du slå på eller av det under Verktyg ▸ Alternativ ▸ LibreOffice ▸ Ribbon-utseende.",
+    "page_text": "Ger LibreOffice utseendet från Microsoft 365. Ändringen gäller nästa gång LibreOffice startar.",
+    "restart_later": "Stäng och öppna LibreOffice igen för att tillämpa det.",
+    "page_checkbox": "Använd Ribbon-utseendet"
   },
   "ja": {
     "name": "Ribbonize",
-    "summary": "Linux の LibreOffice を、ライトモードとダークモードの両方で Microsoft 365 風の外観にします。LibreOffice の GTK 3 プラグイン（libreoffice-gtk3）が必要です。\n\nインストール後、LibreOffice を再起動し、確認が表示されたら［はい］を選んでください。後から［拡張機能］タブ（または［ツール］▸［アドオン］）の「Ribbon の外観」ボタンでオン/オフを切り替えられます。",
+    "summary": "Linux の LibreOffice を、ライトモードとダークモードの両方で Microsoft 365 風の外観にします。LibreOffice の GTK 3 プラグイン（libreoffice-gtk3）が必要です。\n\nインストール後、LibreOffice を再起動し、確認が表示されたら［はい］を選んでください。後からオン/オフを切り替えるには［ツール ▸ オプション ▸ LibreOffice ▸ Ribbon の外観］を開きます。",
     "toggle": "Ribbon の外観",
     "enabled": "Ribbon の外観を有効にしました。",
     "enabled_except": "Ribbon の外観を有効にしました。ただし、すでにカスタマイズされていた次のランチャーは変更していません:",
     "disabled": "Ribbon の外観を無効にしました。",
-    "ask": "LibreOffice で Ribbon の外観を使用しますか？\n\n適用するために LibreOffice が再起動します。後から［拡張機能］タブの「Ribbon の外観」ボタンでオン/オフを切り替えられます。",
-    "restart_now": "適用するために今すぐ LibreOffice を再起動しますか？"
+    "ask": "LibreOffice で Ribbon の外観を使用しますか？\n\n適用するために LibreOffice が再起動します。後から［ツール ▸ オプション ▸ LibreOffice ▸ Ribbon の外観］でオン/オフを切り替えられます。",
+    "page_text": "LibreOffice を Microsoft 365 風の外観にします。変更は次回 LibreOffice を起動したときに適用されます。",
+    "restart_later": "適用するには LibreOffice を閉じて、もう一度開いてください。",
+    "page_checkbox": "Ribbon の外観を使用する"
   },
   "ko": {
     "name": "Ribbonize",
-    "summary": "Linux의 LibreOffice를 밝은 모드와 어두운 모드 모두에서 Microsoft 365 모양으로 바꿉니다. LibreOffice GTK 3 플러그인(libreoffice-gtk3)이 필요합니다.\n\n설치한 후 LibreOffice를 다시 시작하고 물어보면 예를 선택하십시오. 나중에 확장 탭(또는 도구 ▸ 추가 기능)의 “Ribbon 모양” 단추로 켜거나 끌 수 있습니다.",
+    "summary": "Linux의 LibreOffice를 밝은 모드와 어두운 모드 모두에서 Microsoft 365 모양으로 바꿉니다. LibreOffice GTK 3 플러그인(libreoffice-gtk3)이 필요합니다.\n\n설치한 후 LibreOffice를 다시 시작하고 물어보면 예를 선택하십시오. 나중에 켜거나 끄려면 도구 ▸ 옵션 ▸ LibreOffice ▸ Ribbon 모양(으)로 이동하십시오.",
     "toggle": "Ribbon 모양",
     "enabled": "Ribbon 모양을 사용합니다.",
     "enabled_except": "Ribbon 모양을 사용합니다. 다만 이미 사용자 지정된 다음 실행기는 바꾸지 않았습니다:",
     "disabled": "Ribbon 모양을 사용하지 않습니다.",
-    "ask": "LibreOffice에서 Ribbon 모양을 사용하시겠습니까?\n\n적용하려면 LibreOffice가 다시 시작됩니다. 나중에 확장 탭의 “Ribbon 모양” 단추로 켜거나 끌 수 있습니다.",
-    "restart_now": "적용하려면 지금 LibreOffice를 다시 시작하시겠습니까?"
+    "ask": "LibreOffice에서 Ribbon 모양을 사용하시겠습니까?\n\n적용하려면 LibreOffice가 다시 시작됩니다. 나중에 도구 ▸ 옵션 ▸ LibreOffice ▸ Ribbon 모양에서 켜거나 끌 수 있습니다.",
+    "page_text": "LibreOffice를 Microsoft 365 모양으로 바꿉니다. 변경 사항은 다음에 LibreOffice를 시작할 때 적용됩니다.",
+    "restart_later": "적용하려면 LibreOffice를 닫았다가 다시 여십시오.",
+    "page_checkbox": "Ribbon 모양 사용"
   },
   "zh-CN": {
     "name": "Ribbonize",
-    "summary": "让 Linux 上的 LibreOffice 拥有 Microsoft 365 的外观，支持浅色和深色模式。需要 LibreOffice 的 GTK 3 插件（libreoffice-gtk3）。\n\n安装后，请重新启动 LibreOffice，并在询问时选择“是”。以后可以通过“扩展”选项卡（或“工具 ▸ 附加组件”）中的“Ribbon 外观”按钮开启或关闭。",
+    "summary": "让 Linux 上的 LibreOffice 拥有 Microsoft 365 的外观，支持浅色和深色模式。需要 LibreOffice 的 GTK 3 插件（libreoffice-gtk3）。\n\n安装后，请重新启动 LibreOffice，并在询问时选择“是”。以后如需开启或关闭，请前往“工具 ▸ 选项 ▸ LibreOffice ▸ Ribbon 外观”。",
     "toggle": "Ribbon 外观",
     "enabled": "已启用 Ribbon 外观。",
     "enabled_except": "已启用 Ribbon 外观，但以下启动器已被自定义，未作更改：",
     "disabled": "已停用 Ribbon 外观。",
-    "ask": "在 LibreOffice 中使用 Ribbon 外观吗？\n\nLibreOffice 将重新启动以应用此外观。以后可以通过“扩展”选项卡上的“Ribbon 外观”按钮开启或关闭。",
-    "restart_now": "立即重新启动 LibreOffice 以应用吗？"
+    "ask": "在 LibreOffice 中使用 Ribbon 外观吗？\n\nLibreOffice 将重新启动以应用此外观。以后可以在“工具 ▸ 选项 ▸ LibreOffice ▸ Ribbon 外观”中开启或关闭。",
+    "page_text": "让 LibreOffice 拥有 Microsoft 365 的外观。更改将在下次启动 LibreOffice 时生效。",
+    "restart_later": "请关闭并重新打开 LibreOffice 以应用此更改。",
+    "page_checkbox": "使用 Ribbon 外观"
   },
   "zh-TW": {
     "name": "Ribbonize",
-    "summary": "讓 Linux 上的 LibreOffice 擁有 Microsoft 365 的外觀，支援淺色與深色模式。需要 LibreOffice 的 GTK 3 外掛程式（libreoffice-gtk3）。\n\n安裝後，請重新啟動 LibreOffice，並在詢問時選擇「是」。之後可以透過「擴充功能」索引標籤（或「工具 ▸ 附加元件」）中的「Ribbon 外觀」按鈕開啟或關閉。",
+    "summary": "讓 Linux 上的 LibreOffice 擁有 Microsoft 365 的外觀，支援淺色與深色模式。需要 LibreOffice 的 GTK 3 外掛程式（libreoffice-gtk3）。\n\n安裝後，請重新啟動 LibreOffice，並在詢問時選擇「是」。之後如需開啟或關閉，請前往「工具 ▸ 選項 ▸ LibreOffice ▸ Ribbon 外觀」。",
     "toggle": "Ribbon 外觀",
     "enabled": "已啟用 Ribbon 外觀。",
     "enabled_except": "已啟用 Ribbon 外觀，但下列啟動器先前已自訂，未作變更：",
     "disabled": "已停用 Ribbon 外觀。",
-    "ask": "要在 LibreOffice 中使用 Ribbon 外觀嗎？\n\nLibreOffice 將重新啟動以套用此外觀。之後可以透過「擴充功能」索引標籤上的「Ribbon 外觀」按鈕開啟或關閉。",
-    "restart_now": "立即重新啟動 LibreOffice 以套用嗎？"
+    "ask": "要在 LibreOffice 中使用 Ribbon 外觀嗎？\n\nLibreOffice 將重新啟動以套用此外觀。之後可以在「工具 ▸ 選項 ▸ LibreOffice ▸ Ribbon 外觀」中開啟或關閉。",
+    "page_text": "讓 LibreOffice 擁有 Microsoft 365 的外觀。變更將在下次啟動 LibreOffice 時生效。",
+    "restart_later": "請關閉並重新開啟 LibreOffice 以套用此變更。",
+    "page_checkbox": "使用 Ribbon 外觀"
   }
 }

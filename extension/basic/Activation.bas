@@ -28,16 +28,13 @@ Const LIBREOFFICE_START_CENTER_TEXT = &HEEEEEE
 
 Const MSG_YES_NO_QUESTION = 36
 Const ANSWER_YES = 6
+Const MSG_INFORMATION = 64
 
-' The single on/off button: enables when the launcher script is missing, disables otherwise.
-Sub Toggle
-	If FileExists(UserDataUrl("ribbonize/" & LAUNCHER_SCRIPT)) Then Disable Else Enable
-End Sub
-
-' The label next to the button's icon on the Extension tab.
-Sub ToggleLabel
-	Toggle
-End Sub
+' Called by the Options page handler (python/options_handler.py), which cannot restart
+' LibreOffice: the open Options dialog makes LibreOffice refuse to close.
+Function IsEnabled() As Boolean
+	IsEnabled = FileExists(UserDataUrl("ribbonize/" & LAUNCHER_SCRIPT))
+End Function
 
 Sub Enable
 	Dim skipped As String, message As String
@@ -45,17 +42,17 @@ Sub Enable
 	MarkAsked()
 	message = Localized("enabled")
 	If skipped <> "" Then message = Localized("enabled_except") & Chr(10) & skipped
-	OfferRestart(message)
+	ShowRestartHint(message)
 End Sub
 
 Sub Disable
 	DisableForCurrentUser()
 	MarkAsked()
-	OfferRestart(Localized("disabled"))
+	ShowRestartHint(Localized("disabled"))
 End Sub
 
-Sub OfferRestart(message As String)
-	If MsgBox(message & Chr(10) & Chr(10) & Localized("restart_now"), MSG_YES_NO_QUESTION, "Ribbonize") = ANSWER_YES Then Restart
+Sub ShowRestartHint(message As String)
+	MsgBox(message & Chr(10) & Chr(10) & Localized("restart_later"), MSG_INFORMATION, "Ribbonize")
 End Sub
 
 ' Variants without a message box, for running from the command line.

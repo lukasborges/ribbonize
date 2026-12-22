@@ -4,7 +4,7 @@ Basic modules live in extension/basic/*.bas as plain text and become the Ribboni
 library (.xba format) inside the .oxt; the GTK theme goes into theme/Ribbonize/.
 
 Every user-facing text comes from i18n/strings.json, one block per language: it fills
-the @...@ markers in description.xml and registry/Addons.xcu, becomes the
+the @...@ markers in description.xml and registry/OptionsDialog.xcu, becomes the
 description/<language>.txt files and the generated Basic module Translations.
 """
 
@@ -21,7 +21,7 @@ theme_dir = repo / "theme" / "Ribbonize"
 strings_path = repo / "i18n" / "strings.json"
 basic_library = "Ribbonize"
 fallback_language = "en-US"
-templates = {"description.xml", "registry/Addons.xcu"}
+templates = {"description.xml", "registry/OptionsDialog.xcu"}
 
 
 def load_strings():
@@ -55,6 +55,17 @@ def fill_template(text, strings):
     if leftover:
         sys.exit(f"Template marker {leftover.group(0)} has no matching text in {strings_path}.")
     return text
+
+
+def properties_value(text):
+    return "".join(c if 32 <= ord(c) < 127 else f"\\u{ord(c):04x}" for c in text)
+
+
+def dialog_strings(texts):
+    return (
+        f"1.OptionsPage.Text.Label={properties_value(texts['page_text'])}\n"
+        f"2.OptionsPage.UseRibbonLook.Label={properties_value(texts['page_checkbox'])}\n"
+    )
 
 
 def basic_string(text):
@@ -129,6 +140,9 @@ def build(output):
             if path.is_file():
                 oxt.write(path, f"theme/Ribbonize/{path.relative_to(theme_dir).as_posix()}")
         oxt.write(repo / "LICENSE", "LICENSE")
+        for language, texts in strings.items():
+            oxt.writestr(f"dialogs/OptionsPage_{language.replace('-', '_')}.properties", dialog_strings(texts))
+        oxt.writestr(f"dialogs/OptionsPage_{fallback_language.replace('-', '_')}.default", "")
 
 
 output_path = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else repo / "dist" / "Ribbonize.oxt"
