@@ -1,0 +1,26 @@
+/* Ribbonize, dark mode (Office dark theme). GTK3 theme used only by LibreOffice, through the launchers that
+   the Ribbonize extension creates. It inherits the Adwaita theme built into GTK3, so it
+   works on any desktop (GNOME, KDE, XFCE...) without any other theme installed. */
+
+@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-contained-dark.css");
+
+@define-color ui_accent                     #8AB4F8;
+@define-color ui_ribbon                     #2B2B2B;
+@define-color ui_border                     #454545;
+@define-color ui_text                       #D6D6D6;
+@define-color ui_strong_text                #F2F2F2;
+@define-color ui_hover_bg                   #3D3D3D;
+@define-color ui_hover_line                 #5C5C5C;
+@define-color ui_pressed_bg                 #4A4A4A;
+@define-color ui_selected_bg                #2E4A6E;
+@define-color ui_tab_hover                  #363636;
+@define-color ui_field_bg                   #1F1F1F;
+@define-color ui_field_border               #5C5C5C;
+@define-color ui_dialog_button_bg           #333333;
+@define-color ui_dialog_button_border       #5C5C5C;
+@define-color ui_dialog_button_hover_bg     #3D3D3D;
+@define-color ui_dialog_button_hover_border #8AB4F8;
+@define-color ui_dialog_button_active_bg    #4A4A4A;
+@define-color ui_dialog_button_active_border#A8C7FA;
+
+@import url("ribbonize.css");

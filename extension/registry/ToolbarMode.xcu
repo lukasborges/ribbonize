@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Tabbed interface (ribbon) by default in Writer, Calc, Impress and Draw. -->
+<oor:component-data xmlns:oor="http://openoffice.org/2001/registry"
+                    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+                    oor:name="ToolbarMode" oor:package="org.openoffice.Office.UI">
+  <prop oor:name="ActiveWriter" oor:op="fuse"><value>notebookbar.ui</value></prop>
+  <prop oor:name="ActiveCalc" oor:op="fuse"><value>notebookbar.ui</value></prop>
+  <prop oor:name="ActiveImpress" oor:op="fuse"><value>notebookbar.ui</value></prop>
+  <prop oor:name="ActiveDraw" oor:op="fuse"><value>notebookbar.ui</value></prop>
+  <node oor:name="Applications">
+    <node oor:name="Writer" oor:op="fuse"><prop oor:name="Active" oor:op="fuse"><value>notebookbar.ui</value></prop></node>
+    <node oor:name="Calc" oor:op="fuse"><prop oor:name="Active" oor:op="fuse"><value>notebookbar.ui</value></prop></node>
+    <node oor:name="Impress" oor:op="fuse"><prop oor:name="Active" oor:op="fuse"><value>notebookbar.ui</value></prop></node>
+    <node oor:name="Draw" oor:op="fuse"><prop oor:name="Active" oor:op="fuse"><value>notebookbar.ui</value></prop></node>
+  </node>
+</oor:component-data>

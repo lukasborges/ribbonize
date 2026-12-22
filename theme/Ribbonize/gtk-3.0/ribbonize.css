@@ -1,0 +1,318 @@
+/* Ribbonize: rules of the Ribbon look, shared by light and dark mode.
+   The colors come from gtk.css (light) or gtk-dark.css (dark), which import this file.
+
+   LibreOffice limit: inactive tab labels use the window text color, so the tab
+   strip is neutral rather than blue. The Word accent color goes on the active tab. */
+
+* {
+  font-family: "Noto Sans", "Inter", sans-serif;
+  font-size: 9pt;
+}
+
+/* LibreOffice paints its own gaps (around the ribbon, under the menu bar) with the
+   window background, so it matches the ribbon. The canvas around the page is set
+   per mode by the extension's AdjustColors macro instead. */
+window,
+window.background {
+  background-color: @ui_ribbon;
+  color: @ui_text;
+}
+
+/* Tab strip and ribbon body */
+notebook,
+notebook:backdrop {
+  background-color: @ui_ribbon;
+  border: none;
+  box-shadow: none;
+}
+
+notebook > header.top,
+notebook > header.top:backdrop {
+  background-color: @ui_ribbon;
+  border: none;
+  box-shadow: inset 0 -1px @ui_border;
+  padding: 2px 6px 0 6px;
+}
+
+notebook > header.top > tabs,
+notebook > header.top > tabs:backdrop {
+  background-color: transparent;
+  background-image: none;
+}
+
+/* Opaque tabs in the ribbon color, without borders: on Wayland LibreOffice redraws
+   only the hovered tab, and anything see-through left traces of the old drawing. */
+notebook > header.top > tabs > tab,
+notebook > header.top > tabs > tab:backdrop,
+notebook > header.top > tabs > tab:checked,
+notebook > header.top > tabs > tab:checked:backdrop,
+notebook > header.top > tabs > tab:checked:not(:first-child),
+notebook > header.top > tabs > tab:checked:not(:last-child) {
+  background-color: @ui_ribbon;
+  background-image: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  /* 1px above the tab strip baseline, which the header draws */
+  margin: 0 0 1px 0;
+  padding: 4px 13px 6px 13px;
+}
+
+notebook > header.top > tabs > tab:hover:not(:checked),
+notebook > header.top > tabs > tab.prelight-page:not(:checked) {
+  background-color: @ui_tab_hover;
+  box-shadow: none;
+}
+
+/* The active tab is underlined in the accent color, 2px. LibreOffice gives the tabs a
+   fixed width, so the underline spans the tab, kept 6px off its sides so that it reads
+   as part of the tab rather than as a bar. GTK paints inset shadows in reverse order:
+   the side shadows, listed last, cover the ends of the underline. */
+notebook > header.top > tabs > tab:checked,
+notebook > header.top > tabs > tab:checked:backdrop,
+notebook > header.top > tabs > tab:checked:not(:first-child),
+notebook > header.top > tabs > tab:checked:not(:last-child) {
+  box-shadow: inset 0 -2px @ui_accent,
+              inset 6px 0 @ui_ribbon,
+              inset -6px 0 @ui_ribbon;
+}
+
+/* LibreOffice reads the active tab label color from this state */
+notebook > header.top > tabs > tab > label:checked,
+notebook > header.top > tabs > tab:checked > label {
+  color: @ui_accent;
+}
+
+notebook > stack,
+notebook > stack:not(:only-child),
+notebook > stack:not(:only-child):backdrop {
+  background-color: @ui_ribbon;
+  border: none;
+}
+
+/* Toolbars (such as the Impress and Draw drawing bar) in the ribbon color */
+toolbar,
+toolbar.horizontal,
+toolbar.vertical {
+  background-color: @ui_ribbon;
+  background-image: none;
+  border: none;
+  padding: 0;
+}
+
+/* Ribbon buttons: flat, highlighted on hover */
+toolbar button,
+notebook > stack button {
+  background-color: transparent;
+  background-image: none;
+  border: 1px solid transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+toolbar button:hover,
+notebook > stack button:hover {
+  background-color: @ui_hover_bg;
+  border-color: @ui_hover_line;
+}
+
+toolbar button:active,
+toolbar button:checked,
+notebook > stack button:active,
+notebook > stack button:checked {
+  background-color: @ui_pressed_bg;
+  border-color: @ui_hover_line;
+}
+
+/* LibreOffice draws the tab strip menu button (☰) with the generic "button"
+   rule: flat, like the Word ribbon buttons. */
+button:not(.combo),
+button:not(.combo):backdrop {
+  background-color: transparent;
+  background-image: none;
+  border-color: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+button:not(.combo):hover:not(:checked):not(:active) {
+  background-color: @ui_hover_bg;
+  border-color: @ui_hover_line;
+}
+
+button:not(.combo):active,
+button:not(.combo):checked {
+  background-color: @ui_pressed_bg;
+  border-color: @ui_hover_line;
+}
+
+/* Dialog buttons still look like buttons, in the Office style */
+dialog button:not(.combo),
+dialog button:not(.combo):backdrop {
+  background-color: @ui_dialog_button_bg;
+  border: 1px solid @ui_dialog_button_border;
+  border-radius: 0;
+}
+
+dialog button:not(.combo):hover:not(:checked):not(:active) {
+  background-color: @ui_dialog_button_hover_bg;
+  border-color: @ui_dialog_button_hover_border;
+}
+
+dialog button:not(.combo):active {
+  background-color: @ui_dialog_button_active_bg;
+  border-color: @ui_dialog_button_active_border;
+}
+
+/* Message dialogs ("Save changes?") and any button GTK marks as the suggested or the
+   destructive action ("Don't Save"): plain Office dialog buttons in every state.
+   Adwaita paints the destructive one red with white text, and in an unfocused window
+   the flat button rule took its background away, leaving white text on white. */
+messagedialog .dialog-action-area button,
+messagedialog .dialog-action-area button:backdrop,
+button.destructive-action,
+button.destructive-action:backdrop,
+button.suggested-action,
+button.suggested-action:backdrop {
+  background-color: @ui_dialog_button_bg;
+  background-image: none;
+  border: 1px solid @ui_dialog_button_border;
+  border-radius: 0;
+  box-shadow: none;
+  color: @ui_strong_text;
+  text-shadow: none;
+  -gtk-icon-shadow: none;
+}
+
+messagedialog .dialog-action-area button,
+messagedialog .dialog-action-area button:first-child,
+messagedialog .dialog-action-area button:last-child,
+messagedialog .dialog-action-area button:only-child {
+  margin: 0 6px 10px 6px;
+  border-radius: 0;
+}
+
+messagedialog .dialog-action-area button:hover:not(:active),
+messagedialog .dialog-action-area button.destructive-action:hover:not(:active),
+messagedialog .dialog-action-area button.suggested-action:hover:not(:active),
+button.destructive-action:hover:not(:active),
+button.suggested-action:hover:not(:active) {
+  background-color: @ui_dialog_button_hover_bg;
+  background-image: none;
+  border-color: @ui_dialog_button_hover_border;
+  color: @ui_strong_text;
+}
+
+messagedialog .dialog-action-area button:active,
+messagedialog .dialog-action-area button.destructive-action:active,
+messagedialog .dialog-action-area button.suggested-action:active,
+button.destructive-action:active,
+button.suggested-action:active {
+  background-color: @ui_dialog_button_active_bg;
+  background-image: none;
+  border-color: @ui_dialog_button_active_border;
+  color: @ui_strong_text;
+}
+
+/* Fields with a drop-down arrow: the arrow button is part of the field. In the
+   sidebar LibreOffice builds them as an entry followed by a button in a linked box,
+   without the "combo" class, so the flat button rule above would leave it detached. */
+notebook > stack entry,
+notebook > stack combobox entry,
+notebook > stack combobox button,
+box.linked > entry + button,
+box.linked > entry + button:backdrop,
+box.linked > entry + button:hover,
+box.linked > entry + button:active,
+box.linked > entry + button:checked {
+  border-radius: 0;
+  background-color: @ui_field_bg;
+  border-color: @ui_field_border;
+  box-shadow: none;
+  min-height: 20px;
+}
+
+/* Fields, spin boxes and lists everywhere: square corners, thin border */
+entry,
+spinbutton,
+combobox button.combo,
+combobox entry {
+  border-radius: 0;
+  border-color: @ui_field_border;
+  box-shadow: none;
+}
+
+entry:focus,
+spinbutton:focus,
+combobox entry:focus {
+  border-color: @ui_accent;
+}
+
+/* Spin box − and + buttons: flat, highlighted on hover */
+spinbutton button,
+spinbutton button:backdrop {
+  background-color: transparent;
+  background-image: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+spinbutton button:hover:not(:disabled) {
+  background-color: @ui_hover_bg;
+}
+
+spinbutton button:active {
+  background-color: @ui_pressed_bg;
+}
+
+/* Sidebar: panel in the ribbon color and section titles like Word, without a gray
+   band and split by a thin line. The gray square behind each section's options
+   button is painted by LibreOffice, and the theme cannot reach it. */
+viewport {
+  background-color: @ui_ribbon;
+}
+
+expander,
+expander:backdrop {
+  background-color: @ui_ribbon;
+  background-image: none;
+  border-top: 1px solid @ui_border;
+}
+
+expander > title,
+expander > box > title {
+  background-color: transparent;
+  padding: 3px 0;
+}
+
+expander > title > label,
+expander > box > title > label {
+  font-weight: bold;
+  color: @ui_strong_text;
+}
+
+expander > title:hover > label,
+expander > box > title:hover > label {
+  color: @ui_accent;
+}
+
+/* Selection in the Word highlight color */
+selection,
+*:selected,
+treeview.view:selected,
+treeview.view:selected:focus,
+.view:selected:focus,
+row:selected,
+menuitem:hover,
+modelbutton:hover {
+  background-color: @ui_selected_bg;
+  color: @ui_strong_text;
+}
+
+/* Status bar */
+statusbar {
+  background-color: @ui_ribbon;
+  border-top: 1px solid @ui_border;
+  color: @ui_text;
+}

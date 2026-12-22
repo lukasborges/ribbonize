@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Template: build_oxt.py fills the @TITLE:...@ markers from i18n/strings.json.
+     One on/off command: under Tools → Add-Ons (menu interface) and on the Extension tab (tabbed interface). -->
+<oor:component-data xmlns:oor="http://openoffice.org/2001/registry"
+                    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+                    oor:name="Addons" oor:package="org.openoffice.Office">
+  <node oor:name="AddonUI">
+    <node oor:name="AddonMenu">
+      <node oor:name="org.ribbonize.extension.Toggle" oor:op="replace">
+        <prop oor:name="URL" oor:type="xs:string"><value>vnd.sun.star.script:Ribbonize.Activation.Toggle?language=Basic&amp;location=application</value></prop>
+        <prop oor:name="Title" oor:type="xs:string">@TITLE:toggle@</prop>
+        <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+        <prop oor:name="Context" oor:type="xs:string"><value></value></prop>
+      </node>
+    </node>
+    <node oor:name="OfficeNotebookBar">
+      <node oor:name="org.ribbonize.extension.toolbar" oor:op="replace">
+        <node oor:name="org.ribbonize.extension.Toggle" oor:op="replace">
+          <prop oor:name="URL" oor:type="xs:string"><value>vnd.sun.star.script:Ribbonize.Activation.Toggle?language=Basic&amp;location=application</value></prop>
+          <prop oor:name="Title" oor:type="xs:string">@TITLE:toggle@</prop>
+          <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          <prop oor:name="Context" oor:type="xs:string"><value></value></prop>
+        </node>
+        <!-- The Extension tab draws an item with an icon without its title, so the
+             label is a second item, without an icon, right after it. -->
+        <node oor:name="org.ribbonize.extension.ToggleLabel" oor:op="replace">
+          <prop oor:name="URL" oor:type="xs:string"><value>vnd.sun.star.script:Ribbonize.Activation.ToggleLabel?language=Basic&amp;location=application</value></prop>
+          <prop oor:name="Title" oor:type="xs:string">@TITLE:toggle@</prop>
+          <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          <prop oor:name="Context" oor:type="xs:string"><value></value></prop>
+        </node>
+      </node>
+    </node>
+    <!-- Icon for the command, matched by URL; %origin% is this file's folder. -->
+    <node oor:name="Images">
+      <node oor:name="org.ribbonize.extension.image.Toggle" oor:op="replace">
+        <prop oor:name="URL" oor:type="xs:string"><value>vnd.sun.star.script:Ribbonize.Activation.Toggle?language=Basic&amp;location=application</value></prop>
+        <node oor:name="UserDefinedImages">
+          <prop oor:name="ImageSmallURL" oor:type="xs:string"><value>%origin%/../icons/ribbonize_16.png</value></prop>
+          <prop oor:name="ImageBigURL" oor:type="xs:string"><value>%origin%/../icons/ribbonize_26.png</value></prop>
+        </node>
+      </node>
+    </node>
+  </node>
+</oor:component-data>

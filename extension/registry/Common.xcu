@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- LibreOffice defaults that the GTK theme cannot reach. Each user's own choice in
+     Tools → Options still wins over these values. -->
+<oor:component-data xmlns:oor="http://openoffice.org/2001/registry"
+                    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+                    oor:name="Common" oor:package="org.openoffice.Office">
+  <node oor:name="Misc">
+    <!-- 255: the ribbon uses only the window color, without blending in the module blue -->
+    <prop oor:name="NotebookbarColorTransparency" oor:op="fuse"><value>255</value></prop>
+  </node>
+</oor:component-data>
